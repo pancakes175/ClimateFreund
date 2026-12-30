@@ -1,0 +1,52 @@
+name: Update publications
+
+on:
+  schedule:
+    - cron: "17 20 * * 0" # Sundays 20:17 UTC, Monday morning in Melbourne
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-publications
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: publications-update
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # Leave an open pull request alone, so edits made to it are not lost.
+      - name: Check for an open pull request
+        id: existing
+        run: |
+          count=$(gh pr list --head "$BRANCH" --state open --json number --jq length)
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+          if [ "$count" != "0" ]; then
+            echo "::notice::A publications pull request is already open. Merge or close it first."
+          fi
+
+      - name: Look for new papers
+        if: steps.existing.outputs.count == '0'
+        run: python3 bin/update_publications.py --summary "$RUNNER_TEMP/summary.md"
+
+      - name: Open a pull request
+        if: steps.existing.outputs.count == '0'
+        run: |
+          if git diff --quiet -- _bibliography/papers.bib; then
+            echo "No new papers."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git commit -m "Add new publications" -- _bibliography/papers.bib
+          git push --force origin "$BRANCH"
+          gh pr create --base "$GITHUB_REF_NAME" --head "$BRANCH" \
+            --title "Add new publications" --body-file "$RUNNER_TEMP/summary.md"
