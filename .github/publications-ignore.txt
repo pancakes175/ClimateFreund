@@ -1,0 +1,3 @@
+# Papers the automatic publication update should never add.
+# One DOI per line, for example:
+# 10.1234/not-my-paper
