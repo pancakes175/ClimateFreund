@@ -1,0 +1,39 @@
+name: Update media coverage
+
+on:
+  schedule:
+    - cron: "43 19 * * *" # daily at 19:43 UTC, early morning in Melbourne
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: update-media
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Look for new stories
+        run: python3 bin/update_media.py
+
+      - name: Publish them
+        run: |
+          if git diff --quiet -- _data/in_the_media.yml; then
+            echo "Nothing new."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add media coverage" -- _data/in_the_media.yml
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          # Pushes made by a workflow do not start other workflows, so ask for the rebuild.
+          gh workflow run deploy.yml --ref "$GITHUB_REF_NAME"
