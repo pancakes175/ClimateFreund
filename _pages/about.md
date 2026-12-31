@@ -15,6 +15,7 @@ profile:
 
 news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
+in_the_media: true # includes recent media coverage from _data/in_the_media.yml
 social: true # includes social icons at the bottom of the page
 ---
 **My research integrates diverse evidence from various time scales, combining observations, paleoclimate data, and climate model simulations to unravel the complexities of the climate system.**

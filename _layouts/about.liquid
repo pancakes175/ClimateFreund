@@ -64,6 +64,12 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
+    <!-- Media -->
+    {% if page.in_the_media and site.data.in_the_media.size > 0 %}
+      <h2>media</h2>
+      {% include in_the_media.liquid %}
+    {% endif %}
+
     <!-- Social -->
     {% if page.social %}
       <div class="social">

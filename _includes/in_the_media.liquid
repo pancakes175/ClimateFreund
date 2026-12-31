@@ -1,0 +1,15 @@
+{% assign stories = site.data.in_the_media | sort: 'date' | reverse %}
+{% assign shown = 0 %}
+<ul class="mb-4" style="list-style: none; padding-left: 0; font-size: 0.85rem; line-height: 1.4">
+  {% for story in stories %}
+    {% if story.hide %}{% continue %}{% endif %}
+    {% if shown == 7 %}{% break %}{% endif %}
+    {% assign shown = shown | plus: 1 %}
+    <li class="mb-2">
+      <a href="{{ story.url | escape }}" title="{{ story.title | escape }}">{{ story.english | default: story.title | escape }}</a>
+      <span class="text-muted">
+        · {{ story.outlet | escape }}{% if story.english %} (translated){% endif %}, {{ story.date | date: '%b %-d, %Y' }}
+      </span>
+    </li>
+  {% endfor %}
+</ul>

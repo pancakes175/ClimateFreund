@@ -1,0 +1,166 @@
+# Stories for the "media" list on the main page. The newest ones show first.
+# New stories are added here automatically by bin/update_media.py.
+#
+# To hide a story, add "hide: true" to it. If you delete it, it may come back.
+# To add one by hand (radio and TV often need this), copy an entry and change it.
+# "english" is an optional translation, shown instead of the original headline.
+
+- date: 2026-12-07
+  outlet: "La Izquierda Diario"
+  title: "El Niño actual: más de seis veces más probable y más intenso por el calentamiento global"
+  english: "Current El Niño more than six times more likely and more intense because of global warming"
+  url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd01EaVZDRzBZMjJkeHM1LV9ZcnlGODZrTExyX1pzVWQydjJuVVAtb2N6clZndXdwM1ZxT3QxNUl4aXYtOWFhNmlIcWo5bUFrbk8waFhvV2htcDJDRlRBc0xiSndfaXgya3VyQmx0ZEVkbDIzalA4dERTQ21Db0dBMWlqb2I2cTdTU1pOeV9aanNSN0VjR2x2Yld4VjJ1YWFPMEx2OEdrNFJTdzgyOW1HbldMZjNocEx6STlucS130gHGAUFVX3lxTE85ejJLMXhSTm1FWHBLQTVWdzRjUGNxb0VuVlE4NHZQR2w4N1otUS1KZ3BLRFgzNzQ2ZVR2Zm96WlplcTE2OXhDZ2N5aFpPeHdTNVJHRlRCc2Z0MWowR1NhM0VBZm9sQlVUb2JyblZudzVwOGRfNDRmUjVwdEQ2YzBOUF9SdWg3dDZzOGVBN2laTzRVd1BzQ0c0QklkXzlrRFBaWUQ3ZWdmQ1lfeUx3dEJFcVJaVmZYZzNlSXFnZlNJN0c2RThGZw?oc=5"
+
+- date: 2026-12-01
+  outlet: "Perfil"
+  title: "El Niño 2026/27 se acerca a niveles récord y un estudio explica cuánto influyó el cambio climático"
+  english: "El Niño 2026/27 nears record levels, and a study explains how much climate change contributed"
+  url: "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNTBWOFhiLVEyUXRkZjdUcVIwcUdvTXFQSjNweXlRU3I3Wlo5UFBWVDJDdkI0bi1qODZhVFJjemlIMl9aM0pMbTNQSUM0N2lIRkN1Wm9XS3pab3dVOXVXdlg5SE92X0pQa0FTcDVGYlNVM0FjRnEweE1HM1ltY0RuR3dwN25rcWRXNkZKS3Q2VlFDOVFOTFdsc0d2YlRfRTJ1MUNxbEpudmo3MUxnbUpOcEtDMU0tMmVOaFp6TWpocUg4a1kwWU5kMTdMOHhrNms4QkpxR0JIYmc4ek0?oc=5"
+
+- date: 2026-12-01
+  outlet: "eCycle"
+  title: "Crise climática deixou o El Niño de 2026-27 seis vezes mais intenso"
+  english: "Climate crisis made the 2026-27 El Niño six times more intense"
+  url: "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRG5uSGlxTkI0QXg3dTgybzlsWWhXWlVtM2VlNmY4VTFpSEgzeHh0TVFSX2xiWW1FSTlRTzF0VzVJN1ZDNl9tc0J4TGhFRDBvZTNDMVMteEJ6TkhMZ3QxNDRxMG90cGxXNEVpTjhRdjk2ZjJuWlV0Unp1U0o5MWlNbVRKZkhGME9hN2xTZ0NzTTBQdmJVR1B1cGx30gGfAUFVX3lxTE5nNXhZUEFmcnpQVjRId013U0Vmc1hqR0o5UlRVNks2ZXpuOXU0cVlrOFU2UW9aeld6MHBFUU01ZVdodklFY2MyeHBmYWF5OXBFWnBYX1Jqa09oTURBYlpXS3NWelhwdU9ZS1lyQjg3bXJUbjlOclF6dE5xN3lyODZ0UUxzYkpGNGJid1k2bDNaWmVfMHRDWWVjTXdPdzFTYw?oc=5"
+
+- date: 2026-12-01
+  outlet: "CBN"
+  title: "Pesquisa afirma que crise climática tornou o El Niño seis vezes mais provável e mais intenso de ocorrer"
+  english: "Study says climate crisis made El Niño six times more likely and more intense"
+  url: "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUDBBY01pdnFRMVlwc3BZTVhwLU81R0dCTDZ4cTNLWklKeURoUE9USFRQdUhfcXZUeDBDWWhfZWtnNDZjTGNQckJqWHYxZVEyQmc2RlR1MjViYVZpVmRxVFlRS2YzU2NHajdwUk4wamk2MFI1Q3ZocEY4TWZJbHdrTWs5THoyY3gyb1hEQUoyLTlSSTg3ZDU2c2RIMkFmcFE1TFhSVEo1V0xhV3Q2TTBVTk42ZHRMM3VCVWZtU2NTakpseTdoYk1iVGZIU3FVckttaU1JUXI1bmJBNjBCMG5ZZHRGNDF2d1U2TWRmVFN1dXU3Q2d4N0ZN0gGGAkFVX3lxTFB6QzJRdl91YTUtazVSZGkxaXVPVldVclFvallPZlU1dlowekNVOXVCVkdVc0VpZUVwQVlqc2lCei1LWEh0b0dpNHV6QkJWVkphNmJxcy1KS2lzajljOVVuc0VwenEtd3dIMEx0ZnAxbTN0WG9CUF84cjVqZHNpLWJUNzVtMlRGWE5LSlhhcGJITFlyVkpxMXBDR2JOd1ZpeVVhQnN2WG1BTnhoZ3NYOEZwclI4Qk9ybVBWNjlLaE0zak14OHpMQnBSX2wxaktaWTNfQzR1TzE0cnJ4MUdXT2gzdnpXMEV3TWxMTFduOXhNMXJmY1hiQVpndUFvVUFyQUpzRUQ3d1E?oc=5"
+
+- date: 2026-12-01
+  outlet: "Opera Mundi"
+  title: "Aquecimento global tornou El Niño seis vezes mais provável, aponta estudo"
+  english: "Global warming made El Niño six times more likely, study finds"
+  url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWpkSzdTeFVHYy10VlpfbGVic3ZYVjhJaVZkSnRJdzQ4ZWstS3NCMlB0OE43VERneTh0UHRCYXk1eW05OWl2ZDhPaXBqVlRLSXBBc1pUaFpGbVM1X3AyanVwMWREdmN2SzM5SDVYdEVvSklDcnJVNzdRdUJBcHhESHN6OGpnekF3ZG5sOWRRbmRMUVFQbWEtQ29Zd3RGeUprb0kzb0NfUUFJaS10ZUpuZGlqa2ZNQnhf?oc=5"
+
+- date: 2026-11-04
+  outlet: "Radio Mitre"
+  title: "Identificaron una señal climática crucial que podría ayudar a predecir los fenómenos de El Niño y La Niña con hasta un año de antelación"
+  english: "Crucial climate signal identified that could help predict El Niño and La Niña"
+  url: "https://news.google.com/rss/articles/CBMijAJBVV95cUxPUGJ5RlVmOUN2a2RYMTdWczR4bnozYWdCQ0FRaTV6YkdJMkoxVzlJTWliRXRMZmI1V3F5Y191X3RTSlk0VzAxZVJGUWpTTVBERDhKbGlvVmhCX0M5QTJpNGhaWk9mSVd6bFNycjdPM1RtdnZmMjlaaG80dUxDYzVMY2ZZVVBQXzZzYW9uMm1Vd0wzN3FHRVFYMExxSXN2Wk5WU282aXg0WDdualdqUi1wNURkb3hPdlpMYUFaTDBXUzdtazBuVVRuS2pJY1VDSnhVZl9xTW5fbV90WlRJLU5CMnNNYmQzcjY1NUd6MHd2bWNSTzdzZFF4ampmU2lIeHhfVFlvY2V1aHJzS29v?oc=5"
+
+- date: 2026-10-23
+  outlet: "Olhar Digital"
+  title: "Cientistas descobrem como prever El Niño com até um ano de antecedência"
+  english: "Scientists discover how to predict El Niño up to a year in advance"
+  url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxNamNMLUttejlTc1NlTG41WFFKOTlNdUFtSGU2cWIzaTA3XzBDUFlMWGh6eTI4dWZEUmpOcXN6MmxfSUNvandtaGJNdm5LTzZFb082Vm5BUXZLYmV2VTBhaUdnNVhLb0M0R3VfTzNsbnhlemNZTG9Ed1V0V0dCZVNnVjRvRlpmd0pmdEF2Ul9MMVhUalJQYnplSmp5T3JGRnZEaFN4SlEtQWY0ZHI3eVh5emZqZWdseXdRYkhjWWdjd3R1aVQxaGlj?oc=5"
+
+- date: 2023-03-09
+  outlet: "iAgua"
+  title: "Desde 2015, las sequías en Europa son las más extremas en siglos"
+  english: "Since 2015, droughts in Europe have been the most extreme in centuries"
+  url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdkxxajljM19talNoeUY5dTFWNUpWdm40RTJ2YW8zVnBqbUZXRF9PQkg3ZVVkS2JIZU9BNUJxekVINlExOG5xOGJfSUpZY0Z5ZEpvU1EwVHBQa0RlSFhhbS1zbXRWeVJtbkQzdllGTXFUcXpCQmNKaS1lZkVmU3JGR3Y5Sl93TEN4T3B6WnFOeEU0dHl1SXlz?oc=5"
+
+- date: 2019-05-07
+  outlet: "La Vanguardia"
+  title: "El Niño se ha vuelto más fuerte y virulento en los últimos 30 años"
+  english: "El Niño has become stronger and more virulent in the last 30 years"
+  url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ001Z2JzVkhjWFRuYVEtR081UEFEdmlrVnlfWjdKVF9IbzhlaENIVDBRUngzTkRHdjhOR3lneTdxYlp4VHI0bHV2M2VlWTU0VldzRF8ybjFLSGlkQlZXODd1OVN5dGhRdDNja3FUSmNUZnAwa3M1dXN5NERjMWJySGJRQThpZ1JLclpnWHFYd21rbmxwcXNIVEd1eW1mOS1HNGFOOVRTTnhkcGF1dFdrZ0Fpd3JNNndyS3N4dHdKMWF4cElEdDAxNnE2N3ZKZ1ZFMU9kRXpqcndxZw?oc=5"
+
+- date: 2026-12-07
+  outlet: "Australian Museum"
+  title: "Humans raise the risk of a once-in-a-millennium El Nino"
+  url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT3RjTHU1cUpvRkxGLU40M3AwZXNEYzBaMDVjdFVneU9FOF9xS0xzUDBSMC1SQUVFdGJ4eVNQUWE0T1hwaW5WbWZSeFY1U2ZzUXRNbV81TmdOMXN1NGU5X0czSk1HZmFILXVaOVN0ZUZocEtXSVBLaF91RlZORllFeEhsa1p0OXQ3dGlGcXVXMA?oc=5"
+
+- date: 2026-12-07
+  outlet: "Science et vie"
+  title: "Le réchauffement climatique rend le phénomène El Niño actuel six fois plus probable et plus intense, selon une étude"
+  english: "Global warming makes the current El Niño six times more likely and more intense, study says"
+  url: "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSzJmaFp5Z1NkMXhJd2lDV1ZqTEw0d1ZySXgyVEZUYV9ZdExEdEJSUG5NQjg4ZVNZSWtwRjFLY3d5VnhoeFotcUUtUGpDUm9ma3dObkxpVDBacnpJd0FxWWhyajdmT2NwRmdXa1hValNXSXo4X2dVREl3RkU4anR0QURCd2dWZG9HZDFRLUFsMzNfalg1aTZzUUpyMGFvUTZFdTFqeUdVeU5wSnB1Wm80eEhNWG9CRkJ0MkVBWFYzRlNVRmNfeEtrWjBudjY3UVNlcEpJdXNoRWxCc0Vxb0U5R0NEMmxCa3l4M0VjQ1p5bUpNcDVxWGQ4TDZsbUhxb1JyNTlLYnhsajg3RlNlZTNZ?oc=5"
+
+- date: 2026-12-04
+  outlet: "Der Spiegel"
+  title: "Meinung: El Niño: Studie zeigt, wie stark die Erderwärmung ihn verstärkt"
+  english: "Opinion: Study shows how much global warming is intensifying El Niño"
+  url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM2VHdjc1MmJ2cUU3bkwyX19nYVc5YWsxMVJWTTF3RU9YN0dHMnNTT3RnVm5XTlNobmpSallleGRyNlNQT09pZEQ5NjZ1VDZKN0ZfT0dwTDV1UFNqSGJUZ0dsRUJqWEljRTJqTzNrNENMWkc1UXBUVTFLeFhoMVc4aU5FdDFSbkxHX1FNMGRfWFpkWldBMkhSYXE5b1Z3b3JaNXA3SXdRZnFQbElURlhzZ1dwSm44aVJLZVhldTR1NEZvblB5emNwSmZ1UWZBZ2lWU1M1UGkwSzJ1NXFlZlgyS2lkRzZGLU0?oc=5"
+
+- date: 2026-12-02
+  outlet: "ABC News"
+  title: "Monthly global temperatures breach 2C benchmark for first time"
+  url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbnBJVUlqcXJrdXNGQ1dRV0hjdkNhX1NqdXllVnJ0TndNVHZvd0FEeDhoWG5WRlNKRG1vcUU2T01TakFhQW5NdXBQVXFFUGZhejFMNHFLcENJd1g4Y240dm96Sjd3VnB6aURZdkQtNGFuUVoxcjhCNGZSdnhlLXJNZk9TYTlwMnV2WFg3Tk13cw?oc=5"
+
+- date: 2026-12-02
+  outlet: "Scinexx"
+  title: "Klimawandel macht Rekord-El-Niño sechsmal so wahrscheinlich"
+  english: "Climate change makes record El Niño six times more likely"
+  url: "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSnVvODlBTHNMMzhNYXc1Nlc0aHRkN3dSclRlcTVDUU1iNC11UWdvaGptTTJVdDNvcWVRazByaFJmRFJ5cVZNa0t4SUl2X3JOUmZJQUZvZ1ZmZG1wZ0dsZHI1V3pnbUt6dlAyTVFoRU5lbURHVmtBMGZ6VElydldmTnB5QW14S3Noa1p5TEtNM0RJcGVDT3NxQWxuZEFhdTg?oc=5"
+
+- date: 2026-10-27
+  outlet: "GEO"
+  title: "El Niño et La Niña prévisibles 12 mois avant : la piste australienne"
+  english: "El Niño and La Niña predictable 12 months ahead: the Australian lead"
+  url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGlNNU9QMTdOVVRzUnphTmdGZjczV2RJQkZVZDRMdHlXY3M5b1F1ci1oRmxOT1RkOTlmd1p0OGd6ejVqWXZMSHhxWUZrTkY0QTVjTlVGRlFUWlBQdk5va24xbEFBbHUtWnNYZGJKWk8tUnVOMm9USVBSY29hQnF4ZGhOeHhWWEwxWlpMaXJRNkhNdkNnUVRwVktJaS02V0ZsNGVjMjRaUTRSZS1JTU9DMzVQdGw3a1k?oc=5"
+
+- date: 2026-10-26
+  outlet: "El Watan"
+  title: "Phénomène El Niño : Un nouvel indice pour le prévoir un an à l’avance"
+  english: "El Niño: a new clue for predicting it a year in advance"
+  url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0FNVmlsRkdkUVZhR1V2LTNYVDZtazVJTW1TT0lJSVpjQkVFUVRtb284NVFfMEZyT3lzQ0hvWGdOOW9pYUM3V0NXSG9JVXVURjhxY0xEY0NQUTFXSTBScm9IMlRna2ZMMGtRelRFdTRQWjhoenRVXzJhYzdXSjVUR1BnX25KNDFXSmhwTGNPTQ?oc=5"
+
+- date: 2026-10-24
+  outlet: "Scinexx"
+  title: "Pazifikzustand ermöglicht El-Niño-Prognosen zwölf Monate im Voraus"
+  english: "State of the Pacific allows El Niño forecasts twelve months ahead"
+  url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDVZZ1UzTTRXV2FZcHE2SERMb2hyRWx0ZUVUNmstQmhJUE12RTViS0RVSjlPMDBOT0JNZWNxMnU4a2hqT2pYMVdWOHFXZUlfb3dTYXFMQmhfT2c3LVpEbUJMN1dBaktUM3lLQzV1bWI2bWZpMDJxUjd2OWtjaU5iSjhLcFNNR3RYTG9Dd3hSOHR2QTVpSVpMUGY1QTFUakhmcDRaY0laNDh2QTQ?oc=5"
+
+- date: 2026-10-23
+  outlet: "Phys.org"
+  title: "Scientists find key to predicting some El Niño events 12 months ahead"
+  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wVlV0dkVOREc5ZFVQNWxzR20tbUZXX3M1bGdnUWxBMEJabWphTGZHQXpjX3ZHdGNYUXNyVzFZNHFfa2Y0dEFreTVaM0VOY1V3akc1TEQzNEZIa2p6Uk9hUzRjZmdINUNfYlFqbDluYVk?oc=5"
+
+- date: 2026-09-13
+  outlet: "Herald.co.zw"
+  title: "A record-shattering El Niño is almost here"
+  url: "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nZVUtVHRlSzhaTUJZdmhMcVRHOV9TVFZBNWdRaU1aSjZTeEhHV19YS05mTkZ4TmRNbmlJbGFHN0lJUmE5LWplTHkxdElTTEo4cUFNSi1wLTQtbHJrMm1fR1NjY29kWDd1OExqU1VRTG5MenlsWmlTRFN2SlBiZ3c?oc=5"
+
+- date: 2026-05-09
+  outlet: "The Guardian"
+  title: "Second-driest April on record for NSW as likely El Niño brings threat of dry year ahead"
+  url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV19wblo5ZHo2OG9mOHgzTHRtcGVMWnRuQk9abjVNb3lsSzNYM2NRMXJpLV9KOXpyMmZCYkdZZW91aTY1SElIUEJVVVhQSHZ5cmZtdzFvc1pLWEsyVG51NE5BZnZJOWp4SkNBOFpZcHFzTkRtTGxGTjJVbG1OWUw5ZFRPZDl0TWs5eW5feVhzcDVGcko5ZmZNYnNjeVRucHRfbjBraGYwWTA5ODEt?oc=5"
+
+- date: 2023-05-23
+  outlet: "NEUE LANDSCHAFT"
+  title: "Studie: Europaweite Sommerdürren sind höchst ungewöhnlich"
+  english: "Study: Europe-wide summer droughts are highly unusual"
+  url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMlJEZWxDdmQ4ejFVdmRoX0RfUGtuYWd5aUhrTnd2Z2d0a0tIc1BBN1NfOUxKVWlYaERHcTdHWUxjNm9Dc1Vyb3ktemF5eFlVTndqYUx2ZEFfVEp5bW9KbEhjdWllNWtyNW83NXZvUkdzREtzRFpkajBFOVlPdk9Ka3A3Q2NXTzdLY3RlNmJVaGFnLTNTd09hZVVrSTdkTFND?oc=5"
+
+- date: 2023-03-03
+  outlet: "agrarheute"
+  title: "Dürre und Klimakrise: Wie Bäume bezeugen, dass der Mensch Schuld ist"
+  english: "Drought and climate crisis: how trees testify that humans are to blame"
+  url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRVBldnJObGM2X1BoUTlYTWNHYTlnTWxyWkk0RFd1MjFwRVVncU9TNzVkMHpFdG9QOUtwWmg4R2UwaEs2TmdNSzBfc0hqSnlBV0dwMjVOTXpSSXNqVlZhWUlnRWZTSklsWXRjWGxmSkFURDdOQVdhclJmRm5vUlZOWmFsc051Rzc2WjhNZlY5WUFydm44Z25j?oc=5"
+
+- date: 2023-02-18
+  outlet: "MDR"
+  title: "Dürren seit 2015 gehörten zu den schwersten der letzten 400 Jahre"
+  english: "Droughts since 2015 among the most severe of the last 400 years"
+  url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkN5MWxUSDd4V3VVazVwcE56VC1TRW41d0N6TG5BWlVPNFJEX1FTZU4yMDlfQXY1RjJMTVdDUmtEendpbjd6ZFlOQUU5dDhkSEM5U3RRZ05JV19NTnZ3cDN6X1pWUU5lbzdpYnVrQ3IyeTZqeW83X19OS0hiaURKMWFId2RERmVEOFV3YlVYTm5MNWpINnc?oc=5"
+
+- date: 2019-05-10
+  outlet: "The Weather Channel"
+  title: "Revolutionäre Studie: El Niño verändert sich - neue Ausprägung hat verheerende Folgen"
+  english: "Groundbreaking study: El Niño is changing, with devastating consequences"
+  url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDEyN0JRTDY1R0pFODc2RHVOSFN5anFpeldrQ093cHE4ZVU5NXRhbjVGRFlqOW9xM0tTaFY4VGpOX2VXNGZMcUl3T3I5dnZSeVlnRURoZ1UyNlEwUW0zOEE3blN6ZWQxT3Z4U3QwZVBWVHpQRUJpTlJGMTIwNHRXWkd0cC1BeEZWU2FYUnpuMDVWaWFBX1Z3X1B3MzlEbC1yLW9VTlZEeTBwNnFwS3VUamNBRXU4RG80c2s2Nk5zZ3c?oc=5"
+
+- date: 2019-05-07
+  outlet: "Phys.org"
+  title: "El Nino has rapidly become stronger and stranger, according to coral records"
+  url: "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHQTBiM2w2TDFzdEY3V1J5Q0dfSHIxdXBqRUxuQ2M0T3pmWk4tRHVDLWxCYm1tbEVIclRGQ3VGcjhOcVNheVk5XzF1aHhrRFRuVF9XTHRqdjdiODJ2LVdfLVpQdGFtM0NWaEVJeU1EQVRfOXlFb25Z?oc=5"
+
+- date: 2019-05-07
+  outlet: "Down To Earth"
+  title: "El Niños are stronger now, reveals 400-year record"
+  url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2t1WUpDM1JWSXdndDRKOXhvZ2NIVUQ5ZnRmOHpYdmszRU05cGVQbU9GUVFNSWdYYV9sOE5PUF9PMktvVFRMc3BicDItZkNtREcwTkdqTHEzc0lld0FCSlRJQzBoOEx0NUxVTjN2cTZkQUtCZVRGRmlqRWhmbTc1M3RlM3QtV0J3N1hHRmNacjRsUXI5ZmRkaUFveG15NXdJd1Br0gGwAUFVX3lxTE9ieDQ5UXNSNFBlcnVUS0NiRkpsVzdyMFg5R3ZTN201cEpLOTZCa3JLZE5STjJQTjJHYmtaRGZqSUp3WlpYZ1NISHNQTW90c1l5T1VkX0p0VW5kbzJVNlpubGpvVTJhdS0xcmtJZ0k5c0lfNE04b3dCTXBIQ25UNDZxT1VnVjdjRlMxemlVQXN5elBoZkk2VHJ0cU9jRUg5OGJaSFl1Q3I4dzBuZlljVnlE?oc=5"
+
+- date: 2018-06-10
+  outlet: "ABC News"
+  title: "State of the drought: How bad is it and why has it been so dry?"
+  url: "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGpKX2c5cGlibnJXYW1vNGtUVmdBTzNtU3pMM0FmMWZ5ZzNJcHFxY1RGanpIS1NmcUNNRkh3VHVwVk5rNENlT2JzN0dTMlFKUTVLLXNVUUJ4ajN4WjJJZVlra3BBRjlPRnNvOU8wQjl1eUJfVi1qcTUyT3QzTFdSakNXSnNmYlh6WVFuODRidjdNTWowQkVNdTJEOA?oc=5"
+
+- date: 2026-10-27
+  outlet: "Deutschlandfunk"
+  title: "Nach La Niña: El-Niño-Vorhersagen besser als erwartet"
+  english: "After La Niña: El Niño forecasts better than expected"
+  url: "https://www.deutschlandfunk.de/nach-la-nina-el-nino-vorhersagen-besser-als-erwartet-100.html"
